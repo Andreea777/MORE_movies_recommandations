@@ -1,0 +1,207 @@
+/* styles.css */
+body {
+    background-color: #011627;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 80px;
+    color: #BE6E46;
+    margin-top: 70px;
+}
+
+h2 {
+    font-size: 30px;
+    color: #0CA4A5;
+    margin-top: 15px;
+}
+
+h3 {
+    font-size: 24px;
+    color: #62A87C;
+}
+p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+strong {
+    color: #BE6E46;
+}
+
+a {
+    color: #62A87C;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #F6F7F8;
+    text-decoration: underline;
+}
+
+.movie-details {
+    background-color: #1B2A41;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 0 auto;
+    max-width: 800px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #62A87C;
+    color: #F6F7F8;
+    font-size: 18px;  /* Slightly smaller font size */
+    padding: 20px 25px;  /* Slightly reduced padding */
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #004d40;
+}
+
+
+.movie-list {
+    margin-top: 40px;
+    font-size: 20px;
+    color: #F6F7F8;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px 0;
+}
+
+.error {
+    color: red;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.logout-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.logout-button {
+    background-color: #BE6E46;
+    color: #F6F7F8;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.logout-button:hover {
+    background-color: #8B4C34;
+}
+
+/* Add styles for genre buttons */
+.genre-button {
+    background-color: #62A87C;
+    color: #F6F7F8;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: inline-block;
+    text-transform: capitalize;
+}
+
+.genre-button:hover {
+    background-color: #004d40;
+}
+
+.genre-button.active {
+    background-color: #004d40;
+}
+
+.profile-button {
+    background-color: orange;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.profile-button:hover {
+    background-color: darkorange;
+}
+
+.watchlist {
+    margin: 20px;
+}
+
+.watchlist ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.watchlist li {
+    margin: 10px 0;
+}
+
+.watchlist li strong {
+    font-size: 1.2em;
+}
+
+.navigation {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.navigation a {
+    margin: 0 15px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: orange;
+}
+
+.remove-button {
+    background-color: #BE6E46;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+.remove-button:hover {
+    background-color: #8B4C34;
+}
+
+/* styles.css */
+.white-text {
+    color: white;
+}
+
+/* Style for the movie title */
+.movie-title a {
+    color: #BE6E46;  /* Set text color to orange */
+    text-decoration: none;  /* Remove underline by default */
+    font-size: 20px;  /* Set font size for better visibility */
+}
+
+.movie-title a:hover {
+    text-decoration: underline;  /* Underline on hover */
+}
+
