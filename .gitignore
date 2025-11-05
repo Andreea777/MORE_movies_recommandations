@@ -1,0 +1,70 @@
+# -------------------------
+# 🗂 Project Ignored Files
+# -------------------------
+
+# Environment / Sensitive Config Files
+.env
+.env.local
+
+# -------------------------
+# 👤 User / Movie Media
+# -------------------------
+# These folders contain profile pictures or movie posters 
+# and should not be versioned in Git
+user_pictures/
+movies_pictures/
+uploads/
+
+# -------------------------
+# 🗄 Database Dumps
+# -------------------------
+*.sql
+*.backup
+*.dump
+
+# -------------------------
+# 🖥 System Files (Windows / Mac)
+# -------------------------
+Thumbs.db
+.DS_Store
+
+# -------------------------
+# 💻 IDE / Editor Settings
+# -------------------------
+.vscode/
+.idea/
+*.iml
+
+# -------------------------
+# ⚙️ PHP / Application Cache & Logs
+# -------------------------
+*.log
+/tmp/
+cache/
+session/
+
+# -------------------------
+# 📦 Composer / Vendor (if you add it later)
+# -------------------------
+vendor/
+composer.lock
+
+# -------------------------
+# 📦 Node / Frontend (optional future use)
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------
+# 🧪 PHPUnit / Testing (if added later)
+# -------------------------
+coverage/
+.phpunit.result.cache
+
+# -------------------------
+# 🧩 Misc
+# -------------------------
+*.swp
+*.swo
